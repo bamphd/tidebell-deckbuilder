@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEBELL — Keeper of the Drowned Clock</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="sea" width="1600" height="900" aria-hidden="true"></canvas>
+  <div id="vignette" aria-hidden="true"></div>
+
+  <header id="topbar">
+    <div class="brand"><span class="brand-bell" id="brandBell"></span>
+      <div><div class="brand-name">TIDEBELL</div>
+      <div class="brand-sub">Keeper of the Drowned Clock</div></div>
+    </div>
+    <div class="top-stats">
+      <div class="stat" id="statHp" title="Health"></div>
+      <div class="stat" id="statGold" title="Brass coins"></div>
+      <div class="stat" id="statFloor" title="Room"></div>
+      <button class="stat stat-btn" id="statDeck" title="View your deck (D)"></button>
+      <div class="stat" id="statSeed" title="Run seed"></div>
+      <button class="icon-btn" id="soundBtn" title="Sound on/off">SOUND ON</button>
+      <button class="icon-btn" id="helpBtn" title="How to play (H)">? HELP</button>
+    </div>
+  </header>
+
+  <div id="relicBar" aria-label="Relics"></div>
+  <div id="routeBar" aria-label="Route progress"></div>
+  <div id="banner" class="hidden"></div>
+  <main id="screen"></main>
+  <div id="fx" aria-hidden="true"></div>
+  <div id="modal" class="hidden" role="dialog" aria-modal="true"></div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script src="src/game.js"></script>
+</body>
+</html>
